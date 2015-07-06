@@ -1,5 +1,9 @@
 # dwm extras
 
+## dwm
+
+    sudo apt-get -y install dwm
+
 ## xbindkeys
 
     sudo apt-get -y install xbindkeys xbindkeys-config
@@ -17,4 +21,9 @@
     echo 'yeahconsole &' >> ~/.xprofile
     # Default keybinding is Cntl-Alt-y
 
+## dwb
 
+    sudo apt-get -y install dwb
+    dwbem -i adblock_subscriptions
+    # Now launch dwb
+    # And do :adblock_subscribe
