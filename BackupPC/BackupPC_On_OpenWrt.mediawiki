@@ -2,6 +2,8 @@ These are instructions for installing Openwrt on Backfire. This include rsync, a
 
 This is written for Openwrt Backfire (10.03) on the Kirkwood (Arm) architecture. 
 
+As an alternative, there's a community package of backuppc for OpenWrt now, waiting to be pulled into the openwrt/packages repository: [https://github.com/openwrt/packages/pull/5886]
+
 === Dependencies ===
 First you need these dependencies. I'm assuming you have the space. If you don't, where are you putting the backups?
 <pre>
