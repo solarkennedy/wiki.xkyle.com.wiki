@@ -32,6 +32,7 @@ bootz 0x800000;
 Inside the first boot, save the kernel and dtb:
 ```
 mkdir -p /rom/boot
+opkg update && opkg install openssl-util
 wget -O /rom/boot/dockstar.dtb http://downloads.openwrt.org/chaos_calmer/15.05/kirkwood/generic/openwrt-15.05-kirkwood-dockstar.dtb
 wget -O /rom/boot/zImage       http://downloads.openwrt.org/chaos_calmer/15.05/kirkwood/generic/openwrt-15.05-kirkwood-dockstar-zImage
 reboot
